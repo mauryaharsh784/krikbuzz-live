@@ -1,0 +1,37 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> krikbuzz-live@1.0.0 test:integration
+> node --test --test-concurrency=1 tests/integration.test.ts
+
+▶ API, realtime, predictions, chat and AI
+  ✔ health contract (9.038994ms)
+  ✔ signup, login, duplicates, bad input and role escalation (474.344383ms)
+  ✔ authorization: 401 without a token, 403 for fans (23.038465ms)
+  ✔ predictions: submit, duplicate, lock on a wide, scoring and idempotent settlement (158.645797ms)
+  ✔ predictions: a no-ball locks, and an unfinished over is void (78.956443ms)
+  ✔ predictions: concurrent submissions and balls stay consistent (32.800712ms)
+  ✔ balls?since returns every later ball in ascending order across cycles (7.829136ms)
+  ✔ websocket: subscribers get ordered balls; reconnect replays exactly the missed ones (545.240161ms)
+  ✔ websocket: replay races live deliveries without gaps or duplicates (2845.76413ms)
+  ✔ websocket: bad requests are closed; a lost publish is repaired from the database (1708.279075ms)
+  ✔ chat: broadcast, 422 rules and AI rejection, XSS stays text, 429 (231.670765ms)
+  ✔ chat: fails closed when the moderation provider is down (5.983479ms)
+  ✔ ask: grounded answers, refusals, and ungrounded model text is discarded (26.301769ms)
+  ✔ commentary: never delays delivery, retries after failure, then persists (3029.811893ms)
+  ✔ lock and leaderboard updates are broadcast, and the cycle result is stored (477.613005ms)
+  ✔ push: subscribe, a wicket sends an encrypted request, unsubscribe removes it (323.558251ms)
+  ✔ security: login limit, CORS allow-list, SQL text stays data, body size limit (39379.955507ms)
+  ✔ innings summary has exactly three highlights (3.102938ms)
+  ✔ admin status exposes no secrets (3.106298ms)
+✔ API, realtime, predictions, chat and AI (49613.329624ms)
+▶ two instances with Redis Pub/Sub
+  ✔ both receive every ball, replay is correct, one simulator owns the match (5858.62967ms)
+✔ two instances with Redis Pub/Sub (5859.179789ms)
+ℹ tests 20
+ℹ suites 2
+ℹ pass 20
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 55790.751792

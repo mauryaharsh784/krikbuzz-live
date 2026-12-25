@@ -1,0 +1,27 @@
+# Render Blueprint: one web service serves the API, the WebSocket and the built frontend.
+# PostgreSQL is a Neon project created separately. Values marked sync: false are asked for in the dashboard.
+services:
+  - type: web
+    name: krikbuzz-live
+    runtime: docker
+    dockerfilePath: ./Dockerfile
+    # If this folder is not the repository root, set rootDir to its path.
+    plan: free # sleeps when idle, which pauses the match; choose an always-on plan for a live demo
+    region: singapore # pick the region nearest the Neon project
+    numInstances: 1 # more than one needs REDIS_URL
+    healthCheckPath: /api/health
+    autoDeploy: false
+    envVars:
+      - { key: NODE_ENV, value: production }
+      - { key: TRUST_PROXY, value: "1" }
+      - { key: MODERATION_FAIL_MODE, value: closed }
+      - { key: SIMULATOR_INTERVAL_MS, value: "2500" }
+      - { key: JWT_SECRET, generateValue: true }
+      - { key: DATABASE_URL, sync: false } # Neon direct (not "-pooler") string with ?sslmode=require
+      - { key: ADMIN_EMAIL, sync: false }
+      - { key: ADMIN_PASSWORD, sync: false }
+      - { key: LLM_PROVIDER, sync: false }
+      - { key: LLM_API_KEY, sync: false }
+      - { key: LLM_MODEL, sync: false }
+      # Optional: add VAPID_PUBLIC_KEY, VAPID_PRIVATE_KEY and VAPID_SUBJECT for wicket alerts,
+      # and REDIS_URL before raising numInstances.

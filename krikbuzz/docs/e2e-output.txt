@@ -1,0 +1,31 @@
+ok   mobile: live score updates without reload
+ok   mobile: sign up through the dialog
+ok   mobile: submit a prediction and see it recorded
+ok   mobile: leaderboard lists the fan
+ok   mobile: send chat, see rejection, markup stays inert
+ok   mobile: nothing (including toasts) covers the message input
+ok   mobile: composer stays visible when the keyboard shrinks the viewport
+ok   mobile: ask the match
+ok   reconnect: indicator, replay of missed balls, no gaps or duplicates
+ok   offline: reload shows the cached scorecard with its timestamp
+ok   desktop: match and fan-zone tabs, keyboard navigation, theme switch
+ok   admin: fan is refused, admin bowls a ball
+ok   no horizontal overflow or clipped score at 320px dark
+ok   no horizontal overflow or clipped score at 320px light
+ok   no horizontal overflow or clipped score at 360px dark
+ok   no horizontal overflow or clipped score at 360px light
+ok   no horizontal overflow or clipped score at 390px dark
+ok   no horizontal overflow or clipped score at 390px light
+ok   no horizontal overflow or clipped score at 430px dark
+ok   no horizontal overflow or clipped score at 430px light
+ok   no horizontal overflow or clipped score at 768px dark
+ok   no horizontal overflow or clipped score at 768px light
+ok   no horizontal overflow or clipped score at 1024px dark
+ok   no horizontal overflow or clipped score at 1024px light
+ok   no horizontal overflow or clipped score at 1440px dark
+ok   no horizontal overflow or clipped score at 1440px light
+ok   pwa: manifest and service worker pass Chrome installability checks
+ok   voice: a transcript reaches the grounded endpoint; no mic button without support
+ok   loading failure shows an error with a retry that recovers
+ok   no uncaught page errors
+30 passed, 0 failed

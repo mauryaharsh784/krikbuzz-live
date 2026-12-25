@@ -1,0 +1,53 @@
+▶ API, realtime, predictions, chat and AI
+  ✔ health contract (8.566931ms)
+  ✔ signup, login, duplicates, bad input and role escalation (325.703898ms)
+  ✔ authorization: 401 without a token, 403 for fans (19.142366ms)
+  ✔ predictions: submit, duplicate, lock on a wide, scoring and idempotent settlement (132.549521ms)
+  ✔ predictions: a no-ball locks, and an unfinished over is void (163.555564ms)
+  ✔ predictions: concurrent submissions and balls stay consistent (86.030393ms)
+  ✔ balls?since returns every later ball in ascending order across cycles (12.170883ms)
+  ✔ websocket: subscribers get ordered balls; reconnect replays exactly the missed ones (577.966832ms)
+  ✔ websocket: replay races live deliveries without gaps or duplicates (3208.889322ms)
+  ✔ websocket: bad requests are closed; a lost publish is repaired from the database (1716.345129ms)
+  ✔ chat: broadcast, 422 rules and AI rejection, XSS stays text, 429 (267.731615ms)
+  ✔ chat: fails closed when the moderation provider is down (10.198871ms)
+  ✔ ask: grounded answers, refusals, and ungrounded model text is discarded (37.107235ms)
+  ✔ commentary: never delays delivery, retries after failure, then persists (6559.228834ms)
+  ✔ lock and leaderboard updates are broadcast, and the cycle result is stored (536.992072ms)
+  ✔ push: subscribe, a wicket sends an encrypted request, unsubscribe removes it (324.25599ms)
+  ✔ security: login limit, CORS allow-list, SQL text stays data, body size limit (35105.16785ms)
+  ✔ innings summary has exactly three highlights (4.880728ms)
+  ✔ admin status exposes no secrets (4.194718ms)
+✔ API, realtime, predictions, chat and AI (49357.970174ms)
+▶ two instances with Redis Pub/Sub
+  ✔ both receive every ball, replay is correct, one simulator owns the match (5921.721677ms)
+✔ two instances with Redis Pub/Sub (5922.399844ms)
+✔ engine: wides and no-balls add runs but not legal balls (2.159681ms)
+✔ engine: overs read 4.5 then 5.0 (0.813139ms)
+✔ engine: run rate is total runs per legal over (0.230189ms)
+✔ engine: strike rotates on odd runs, runs on wides, and at over end (0.47613ms)
+✔ engine: wickets bring in the next batter and ten wickets end the innings (0.862038ms)
+✔ engine: innings ends on overs or a passed target, with results (0.512107ms)
+✔ engine: impossible deliveries are rejected (0.340377ms)
+✔ engine: 5,000 simulated deliveries keep batting, bowling and extras consistent (26.713638ms)
+✔ predictions: buckets, scoring and eligibility (1.515385ms)
+✔ predictions: the browser rule matches the server rule after every delivery (1.270594ms)
+✔ ask: deterministic facts, refusal and injection (3.241979ms)
+✔ grounding: invented numbers, names and embellishments are rejected (2.947989ms)
+✔ moderation: rules, AI verdict, provider failure and malformed output (4.130488ms)
+✔ auth: argon2id hashes and tamper-proof tokens (110.964247ms)
+✔ config: rejects weak secrets and ignores empty values (5.946398ms)
+✔ rate limit: rolling window of 5 per 10 seconds (0.443328ms)
+✔ client stream: duplicates and gaps are never applied (0.276311ms)
+✔ hub: live balls arriving during a slow replay are delivered once, in order (83.745942ms)
+✔ hub: a client that stops reading is disconnected, not buffered forever (0.544479ms)
+✔ design tokens meet WCAG AA text contrast in both themes (1.750409ms)
+✔ push: payload decrypts with the subscriber key (RFC 8291), foreign hosts refused (3.641977ms)
+ℹ tests 41
+ℹ suites 2
+ℹ pass 41
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 56202.509872

@@ -1,0 +1,52 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+added 78 packages in 2s
+npm warn install-scripts 1 package has install scripts not yet covered by allowScripts:
+npm warn install-scripts   esbuild@0.28.2 (postinstall: node install.js)
+npm warn install-scripts
+npm warn install-scripts Run `npm install-scripts ls` to review, or `npm install-scripts approve <pkg>` to allow.
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> krikbuzz-live@1.0.0 build
+> node scripts/build.ts
+
+built app-4d3ea11337.js (269 kB), app-10d5945978.css
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> krikbuzz-live@1.0.0 typecheck
+> tsc -p tsconfig.json && tsc -p tsconfig.web.json
+
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> krikbuzz-live@1.0.0 test:unit
+> node --test tests/unit.test.ts
+
+✔ engine: wides and no-balls add runs but not legal balls (3.59317ms)
+✔ engine: overs read 4.5 then 5.0 (0.678398ms)
+✔ engine: run rate is total runs per legal over (0.238871ms)
+✔ engine: strike rotates on odd runs, runs on wides, and at over end (0.340411ms)
+✔ engine: wickets bring in the next batter and ten wickets end the innings (1.091276ms)
+✔ engine: innings ends on overs or a passed target, with results (0.492815ms)
+✔ engine: impossible deliveries are rejected (0.280152ms)
+✔ engine: 5,000 simulated deliveries keep batting, bowling and extras consistent (49.221384ms)
+✔ predictions: buckets, scoring and eligibility (1.390847ms)
+✔ predictions: the browser rule matches the server rule after every delivery (0.683226ms)
+✔ ask: deterministic facts, refusal and injection (3.03662ms)
+✔ grounding: invented numbers, names and embellishments are rejected (2.577936ms)
+✔ moderation: rules, AI verdict, provider failure and malformed output (4.406768ms)
+✔ auth: argon2id hashes and tamper-proof tokens (304.581333ms)
+✔ config: rejects weak secrets and ignores empty values (8.256056ms)
+✔ rate limit: rolling window of 5 per 10 seconds (0.233424ms)
+✔ client stream: duplicates and gaps are never applied (1.274537ms)
+✔ hub: live balls arriving during a slow replay are delivered once, in order (92.214286ms)
+✔ hub: a client that stops reading is disconnected, not buffered forever (0.391937ms)
+✔ design tokens meet WCAG AA text contrast in both themes (1.591073ms)
+✔ push: payload decrypts with the subscriber key (RFC 8291), foreign hosts refused (17.382252ms)
+ℹ tests 21
+ℹ suites 0
+ℹ pass 21
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1037.918123

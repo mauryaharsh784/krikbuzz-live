@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-24T18:44:23.060Z",
+  "url": "http://localhost:3456",
+  "durationSeconds": 120,
+  "clientsRequested": 50,
+  "clientsConnected": 50,
+  "clientsReconnected": 10,
+  "deliveriesGenerated": 48,
+  "deliveriesExpected": 2400,
+  "deliveriesReceived": 2400,
+  "missing": 0,
+  "duplicates": 0,
+  "outOfOrder": 0,
+  "replayedAfterReconnect": 40,
+  "liveLatencyMs": {
+    "samples": 2410,
+    "p50": 8,
+    "p95": 34,
+    "max": 44
+  }
+}

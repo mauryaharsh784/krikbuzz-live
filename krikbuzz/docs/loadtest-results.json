@@ -1,0 +1,44 @@
+[
+  {
+    "date": "2026-12-23T06:43:49.933Z",
+    "url": "http://localhost:3111",
+    "durationSeconds": 150,
+    "clientsRequested": 50,
+    "clientsConnected": 50,
+    "clientsReconnected": 10,
+    "deliveriesGenerated": 61,
+    "deliveriesExpected": 3050,
+    "deliveriesReceived": 3050,
+    "missing": 0,
+    "duplicates": 0,
+    "outOfOrder": 0,
+    "replayedAfterReconnect": 40,
+    "liveLatencyMs": {
+      "samples": 3010,
+      "p50": 5,
+      "p95": 10,
+      "max": 54
+    }
+  },
+  {
+    "date": "2026-12-23T06:45:50.597Z",
+    "url": "http://localhost:3111",
+    "durationSeconds": 90,
+    "clientsRequested": 500,
+    "clientsConnected": 500,
+    "clientsReconnected": 100,
+    "deliveriesGenerated": 180,
+    "deliveriesExpected": 90000,
+    "deliveriesReceived": 90000,
+    "missing": 0,
+    "duplicates": 0,
+    "outOfOrder": 0,
+    "replayedAfterReconnect": 2000,
+    "liveLatencyMs": {
+      "samples": 89500,
+      "p50": 8,
+      "p95": 16,
+      "max": 27
+    }
+  }
+]
